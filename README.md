@@ -33,6 +33,27 @@ ArchiveClaw monitors your Instagram DMs for shared reels/posts from a specific s
 
 Each archived item gets a `metadata.json` containing: title, category, tags, summary, full transcript, visual analysis, extracted tips/prompts, engagement stats, and more.
 
+## Simple OpenClaw flow
+
+In practice, the workflow is very simple:
+
+1. You send a reel or post to your agent's Instagram account.
+2. On a schedule (for example every few hours), ArchiveClaw runs automatically.
+3. It reads the DM thread, finds new shared media, downloads it, and extracts frames/audio/text.
+4. The extracted signals are sent to an OpenClaw agent.
+5. The agent decides what the content is about, how it should be categorized, and what information is actually worth keeping.
+6. ArchiveClaw saves the result into the archive with structured metadata.
+7. Later, you can ask the agent for specific information from the archive in natural language.
+
+Example:
+- You send cooking reels over time.
+- ArchiveClaw processes them and the OpenClaw agent extracts recipes, ingredients, techniques, and tags.
+- Later you can ask something like: **"I want a crunchy recipe"** and the agent can tell you which archived reels match that idea.
+
+So the real flow is:
+
+**Instagram DM → ArchiveClaw processing → OpenClaw reasoning → searchable personal knowledge base**
+
 ## Categories
 
 Categories are **dynamic** — ArchiveClaw discovers existing folders in your archive and can create new ones as needed. Some example categories:

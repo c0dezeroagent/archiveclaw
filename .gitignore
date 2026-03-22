@@ -1,0 +1,17 @@
+.env
+data/session.json
+data/processed_urls.db
+data/
+temp/
+logs/
+archive/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.DS_Store
+Thumbs.db
